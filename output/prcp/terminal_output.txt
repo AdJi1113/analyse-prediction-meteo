@@ -1,0 +1,21 @@
+variable analysee: prcp
+Periode: 1950-01-01 -> 2024-12-31
+N = 27394 | manquants (brut) = 0
+mean = 1.713 | std = 3.95
+Sauvegardé : output\prcp/signal_5ans.png
+Sauvegardé : output\prcp/signal_1an.png
+Sauvegardé : output\prcp/spectrum_20ans.png
+===== ANALYSE DES CYCLES =====
+Cycle annuel detecte via FFT : 365.3 jours ~ 1.00 an(s)
+Cycles synoptiques :
+Periode minimale = 2.0 jours
+Periode maximale = 361.0 jours
+Cycles pluriannuels :
+Periode minimale = 1.96 ans
+Periode maximale = 74.25 ans
+Sauvegarde : output\prcp/modele_vs_signal.png
+Amplitude A = 33.15
+Moyenne mu = 1.71
+Ecart-type du bruit = 23.35
+Sauvegarde : output\prcp/bruit.png
+Proportion de bruit : 3494.6 %

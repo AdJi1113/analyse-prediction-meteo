@@ -1,0 +1,21 @@
+variable analysee: snow
+Periode: 1950-01-01 -> 2024-12-31
+N = 27394 | manquants (brut) = 4006
+mean = 5.499 | std = 20.466
+Sauvegardé : output\snow/signal_5ans.png
+Sauvegardé : output\snow/signal_1an.png
+Sauvegardé : output\snow/spectrum_20ans.png
+===== ANALYSE DES CYCLES =====
+Cycle annuel detecte via FFT : 27394.0 jours ~ 75.05 an(s)
+Cycles synoptiques :
+Periode minimale = 8.0 jours
+Periode maximale = 306.0 jours
+Cycles pluriannuels :
+Periode minimale = 2.02 ans
+Periode maximale = 74.88 ans
+Sauvegarde : output\snow/modele_vs_signal.png
+Amplitude A = 200.0
+Moyenne mu = 5.5
+Ecart-type du bruit = 136.3
+Sauvegarde : output\snow/bruit.png
+Proportion de bruit : 4435.7 %

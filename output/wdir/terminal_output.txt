@@ -1,0 +1,2 @@
+variable analysee: wdir
+Toutes les valeurs sont manquantes, analyse ignoree.

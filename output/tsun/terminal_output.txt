@@ -1,0 +1,19 @@
+variable analysee: tsun
+Periode: 1950-01-01 -> 2024-12-31
+N = 27394 | manquants (brut) = 12965
+mean = 213.705 | std = 233.26
+Sauvegardé : output\tsun/signal_5ans.png
+Sauvegardé : output\tsun/signal_1an.png
+Sauvegardé : output\tsun/spectrum_20ans.png
+===== ANALYSE DES CYCLES =====
+Cycle annuel detecte via FFT : 27394.0 jours ~ 75.05 an(s)
+Cycles synoptiques : aucun pic detecte.
+Cycles pluriannuels :
+Periode minimale = 1.06 ans
+Periode maximale = 42.20 ans
+Sauvegarde : output\tsun/modele_vs_signal.png
+Amplitude A = 465.0
+Moyenne mu = 213.7
+Ecart-type du bruit = 309.13
+Sauvegarde : output\tsun/bruit.png
+Proportion de bruit : 175.6 %

@@ -1,0 +1,17 @@
+variable analysee: pres
+Periode: 1950-01-01 -> 2024-12-31
+N = 27394 | manquants (brut) = 16317
+mean = 1016.993 | std = 5.475
+Sauvegardé : output\pres/signal_5ans.png
+Sauvegardé : output\pres/signal_1an.png
+Sauvegardé : output\pres/spectrum_20ans.png
+===== ANALYSE DES CYCLES =====
+Cycle annuel detecte via FFT : 6848.5 jours ~ 18.76 an(s)
+Cycles synoptiques : aucun pic detecte.
+Cycles pluriannuels : aucun pic detecte.
+Sauvegarde : output\pres/modele_vs_signal.png
+Amplitude A = 32.55
+Moyenne mu = 1016.99
+Ecart-type du bruit = 22.88
+Sauvegarde : output\pres/bruit.png
+Proportion de bruit : 1746.3 %

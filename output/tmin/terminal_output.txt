@@ -1,0 +1,21 @@
+variable analysee: tmin
+Periode: 1950-01-01 -> 2024-12-31
+N = 27394 | manquants (brut) = 0
+mean = 6.332 | std = 6.666
+Sauvegardé : output\tmin/signal_5ans.png
+Sauvegardé : output\tmin/signal_1an.png
+Sauvegardé : output\tmin/spectrum_20ans.png
+===== ANALYSE DES CYCLES =====
+Cycle annuel detecte via FFT : 365.3 jours ~ 1.00 an(s)
+Cycles synoptiques :
+Periode minimale = 8.0 jours
+Periode maximale = 363.0 jours
+Cycles pluriannuels :
+Periode minimale = 2.00 ans
+Periode maximale = 74.13 ans
+Sauvegarde : output\tmin/modele_vs_signal.png
+Amplitude A = 23.5
+Moyenne mu = 6.33
+Ecart-type du bruit = 11.77
+Sauvegarde : output\tmin/bruit.png
+Proportion de bruit : 311.7 %
